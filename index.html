@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Expense Splitter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>💰 Expense Splitter</h1>
+        <p>Split expenses easily with your friends!</p>
+
+        <div class="expense-box">
+
+            <h2>Add New Expense</h2>
+
+            <label>Expense Name</label>
+            <input type="text" id="expenseName" placeholder="e.g. Dinner">
+
+            <label>Amount (₹)</label>
+            <input type="number" id="amount" placeholder="Enter amount">
+
+            <label>Paid By</label>
+            <input type="text" id="paidBy" placeholder="Enter friend's name">
+
+            <label>Split Between (Friends)</label>
+            <input type="text" id="participants" placeholder="Rahul, Aman, Priya, Neha">
+
+
+            <button id="addExpenseBtn">Add Expense</button>
+
+        </div>
+
+        <!-- Balance Dashboard -->
+
+        <div class="dashboard">
+
+            <h2>💰 Balance Dashboard</h2>
+
+            <div class="total-box">
+                <h3>Total Group Expenses</h3>
+                <h1 id="totalExpenses">₹0</h1>
+            </div>
+
+            <div class="balance-box">
+                <h3>Individual Balances</h3>
+                <div id="balanceSummary">
+                    No balances yet.
+                </div>
+            </div>
+
+            <div class="settlement-box">
+                <h3>Who Pays Whom?</h3>
+                <div id="settlements">
+                    No settlements yet.
+                </div>
+            </div>
+
+        </div>
+
+        <div class="expense-list">
+            <h2>Expense History</h2>
+
+            <div id="expenseHistory">
+                No expenses added yet.
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
